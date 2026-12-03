@@ -1,0 +1,8 @@
+// OPERATORS : ek symbol hota jo kisi value ya variable per perform ho skta.
+#include<stdio.h>
+int main()
+{
+    int a = 10, b = 5;
+    printf("%d", a+b);
+    return 0;
+}
